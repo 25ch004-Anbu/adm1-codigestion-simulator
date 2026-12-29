@@ -1,0 +1,8 @@
+{
+  "project_id": "C-02",
+  "data_origin": "deterministic_bioprocess_ode",
+  "nom_final_VFA": 0.12337203885804558,
+  "shock_final_VFA": 38.58449288940256,
+  "nom_final_CH4": 0.2480041006924833,
+  "shock_final_CH4": 0.005933341283694939
+}
